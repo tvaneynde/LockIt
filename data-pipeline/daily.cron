@@ -1,0 +1,2 @@
+# 每天凌晨 2 点运行 summary processor
+0 2 * * * /Users/xushulin/Desktop/project/data-pipeline/.venv/bin/python /Users/xushulin/Desktop/project/data-pipeline/Main.py >> /Users/xushulin/Desktop/project/data-pipeline/logs/locker_summary.log 2>&1
